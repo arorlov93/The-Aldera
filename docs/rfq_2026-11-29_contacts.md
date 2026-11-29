@@ -11,8 +11,14 @@
 | 5 | Covitar s.r.o. | Чехия | info@covitar.cz | срок 3-8 недель от утверждённого образца, повтор 3-4 недели |
 | 6 | BMP Production GmbH | Германия | a.bohnenberg@bmp-production.de | регистрации FDA нет (29.11) |
 | 7 | Pharma Europe (Pharma Market Solutions SIA) | Латвия | katrine@pharmamanufacture.eu | стандартный магний буферизованный (29.11) |
-| 8 | Vision Meditech Group | Чехия | почта не видна, чат Wonnda | 20.11: «да» на 100 мг чистого бисглицината |
+| 8 | Vision Meditech Group | Чехия | jon@visionmeditechgroup.com | 20.11: «да» на 100 мг чистого бисглицината; профиль в основном пластыри, срок 2-10 недель |
+| 9 | Valphira Medical Solutions GmbH | Германия | frank.elvers@valphira.com | капсулы, фасовка (co-packing), вторичная упаковка; производство в Германии |
+| 10 | Mighty Supplements | не указана (сайт mighti.me) | taavi@mighti.me | капсулы и порошки, профиль на грибах |
+| 11 | MedPro Nutraceuticals | Латвия (medpro.lv) | medpro@medpro.lv | **есть одноразовые саше и фасовка**, регуляторная поддержка |
+| 12 | Activ'Inside | Франция | hello@activinside.com | известен как производитель ингредиентов (экстрактов), проверить, делают ли готовые капсулы |
 
 ## Для вставки в поле «Скрытая копия»
 
-mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz
+mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com
+
+Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
