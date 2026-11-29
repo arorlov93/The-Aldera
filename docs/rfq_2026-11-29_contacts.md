@@ -16,9 +16,14 @@
 | 10 | Mighty Supplements | не указана (сайт mighti.me) | taavi@mighti.me | капсулы и порошки, профиль на грибах |
 | 11 | MedPro Nutraceuticals | Латвия (medpro.lv) | medpro@medpro.lv | **есть одноразовые саше и фасовка**, регуляторная поддержка |
 | 12 | Activ'Inside | Франция | hello@activinside.com | известен как производитель ингредиентов (экстрактов), проверить, делают ли готовые капсулы |
+| 13 | Private Vitamin | не указана | sales@privatevitamin.com | капсулы, порошки; от 1 000 капсул; срок 4-6 недель |
+| 14 | Lab Formula (Lombardia) | Бельгия | alain@lombardia.be | широкий профиль, есть капсулы |
+| 15 | Biostile d.o.o. | Словения | samo.bahor@biostile.si | **капсулирование и фасовка в саше**, полный цикл (CDMO) |
+| 16 | Superior Supplement Manufacturing | США | contact@superiorsupplementmfg.com | ранее: нет в реестре NSF GMP (docs/QUOTES_RAW.md) |
+| 17 | SuppliPack | Бельгия (Zwalm) | info@supplipack.com (с сайта supplipack.com/contact) | FSSC 22000; капсулы, блистеры, коробки; срок 2-3 недели, 1-2 недели если материалы на месте |
 
 ## Для вставки в поле «Скрытая копия»
 
-mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com
+mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, contact@superiorsupplementmfg.com, info@supplipack.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
