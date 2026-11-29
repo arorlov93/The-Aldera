@@ -22,8 +22,18 @@
 | 16 | Superior Supplement Manufacturing | США | contact@superiorsupplementmfg.com | ранее: нет в реестре NSF GMP (docs/QUOTES_RAW.md) |
 | 17 | SuppliPack | Бельгия (Zwalm) | info@supplipack.com (с сайта supplipack.com/contact) | FSSC 22000; капсулы, блистеры, коробки; срок 2-3 недели, 1-2 недели если материалы на месте |
 
+| 18 | Mycogenius | Нидерланды (NL862261168B01) | info@functionalmushrooms.eu | профиль на грибах, капсулы и порошки; скорее всего не наш профиль |
+| 19 | Green Star Labs Inc. | США | victor.rivera@greenstarlabs.net | широкий профиль, есть капсулы |
+| 20 | Vitalpax Inc | США | zachp@vitalpax.com | минимум 5 000 единиц; капсулы, своя или готовая формула |
+| 21 | Divine Design Manufacturing | США | info@divinedesignmanufacturing.com | капсулы, фасовка (co-packing) |
+| 22 | BL Bio Lab | США (по профилю) | damelin@blbiolab.com | капсулы, порошки, широкий профиль |
+
 ## Для вставки в поле «Скрытая копия»
 
-mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, contact@superiorsupplementmfg.com, info@supplipack.com
+Европа и прочие:
+mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu
+
+США:
+contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
