@@ -4,23 +4,22 @@
 
 ---
 
-Задача: разослать одно и то же письмо 42 производителям с почты info@thealdera.com через Gmail в браузере. Владелец утвердил текст, отправлять можно.
+Задача: отправить 42 ОТДЕЛЬНЫХ письма 42 производителям с почты info@thealdera.com через Gmail в браузере. Владелец утвердил текст, отправлять можно.
 
 ПРАВИЛА
-1. Открой Gmail и убедись, что в правом верхнем углу активен ящик info@thealdera.com. Если активен другой ящик, переключись на info@thealdera.com. Если такого ящика нет, остановись и сообщи.
-2. Каждое письмо отправляй ОТДЕЛЬНО одному адресату: поле «Кому» = один адрес из списка. Не используй «Копия» и «Скрытая копия», не ставь несколько адресатов в одно письмо.
-3. Тему и текст вставляй ДОСЛОВНО, без изменений, без вложений, без подписи Gmail сверху или снизу (если подпись подставляется автоматически, удали её из письма).
-4. Между отправками делай паузу 20-30 секунд, чтобы Gmail не счёл это спамом.
-5. Если Gmail показывает ошибку, предупреждение о лимите или просит подтверждение, остановись и сообщи, на каком адресе.
-6. Ничего не отвечай на входящие письма и ничего не удаляй.
-7. В конце пришли отчёт: таблица «адрес / отправлено или ошибка», и проверь папку «Отправленные», что там 42 письма с этой темой.
+1. Открой Gmail и убедись, что в правом верхнем углу активен ящик info@thealdera.com. Если активен другой ящик, переключись. Если такого ящика нет, остановись и сообщи.
+2. На каждую строку таблицы АДРЕСАТЫ создавай НОВОЕ письмо через «Написать». В поле «Кому» ровно один адрес из этой строки. Поля «Копия» и «Скрытая копия» НЕ использовать никогда. Не отвечай в старые цепочки и не пересылай отправленное.
+3. Первая строка письма: «Hello <Имя из таблицы> team,» (например: Hello Covitar team,). Дальше тема и текст ДОСЛОВНО, как ниже, без изменений и без вложений.
+4. Если Gmail автоматически подставляет подпись, удали её: подпись уже есть в тексте.
+5. Между отправками пауза 40-60 секунд.
+6. Если Gmail показывает ошибку, предупреждение о лимите, просит подтверждение или пишет «адрес не найден», остановись и сообщи, на каком номере.
+7. Ничего не отвечай на входящие и ничего не удаляй.
+8. В конце пришли отчёт: таблица «номер / адрес / отправлено или ошибка», и проверь в папке «Отправленные», что каждое письмо ушло одному адресату.
 
-ТЕМА (одинаковая для всех):
+ТЕМА (одинаковая):
 RFQ: magnesium capsules, 2 products, 150,000 capsules each, reply by December 2
 
-ТЕКСТ (одинаковый для всех):
-
-Hello,
+ТЕКСТ (после строки приветствия, одинаковый):
 
 We are The Aldera, a US supplement brand (518 GROUP LLC, Florida). We sell in the US (TikTok Shop, Amazon) and from spring 2027 in France. We are choosing the manufacturer for our first batch and need your quote by Wednesday, December 2.
 
@@ -52,50 +51,49 @@ The Aldera | 518 GROUP LLC
 +1 929 830 0038
 info@thealdera.com
 
-АДРЕСАТЫ (42, по одному письму на адрес)
+АДРЕСАТЫ (42 строки = 42 отдельных письма)
 
-Европа и другие:
-1. mmocarski@equalanpharma.eu
-2. info@nutradare.com
-3. info@vitalforcelabs.com
-4. demkova@pharmalabs.eu
-5. info@covitar.cz
-6. frank.elvers@valphira.com
-7. taavi@mighti.me
-8. medpro@medpro.lv
-9. hello@activinside.com
-10. sales@privatevitamin.com
-11. alain@lombardia.be
-12. samo.bahor@biostile.si
-13. info@supplipack.com
-14. info@functionalmushrooms.eu
-15. nphillips@pipingrock.com
-
-США:
-16. contact@superiorsupplementmfg.com
-17. victor.rivera@greenstarlabs.net
-18. zachp@vitalpax.com
-19. info@divinedesignmanufacturing.com
-20. damelin@blbiolab.com
-21. cs@torolabsltd.com
-22. ashley@ecusa.co
-23. youngsomeherbs@gmail.com
-24. matt@formahead.com
-25. apascal@uniwelllabs.com
-26. info@conceptmatrixsolutions.com
-27. rahul@peakfinitylabs.com
-28. hello@finoranutra.com
-29. jdraper@dynamicnutraceuticals.com
-30. info@wellaliments.com
-31. operations@smashpharma.com
-32. admin@productmgmtgroup.com
-33. info@ssttekinc.com
-34. sunil@avivanaturals.com
-35. kennyh@originnutra.com
-36. support@adeptlifesciences.com
-37. sarah@solislabs.com
-38. sales@naturesbrands.com
-39. alphacreationsca@outlook.com
-40. auriorganic@gmail.com
-41. info@kiefpak.com
-42. info@premierformulations.com
+| № | Имя для приветствия | Кому |
+|---|---|---|
+| 1 | Equalan Pharma | mmocarski@equalanpharma.eu |
+| 2 | NutraDare | info@nutradare.com |
+| 3 | Vitalforce Labs | info@vitalforcelabs.com |
+| 4 | RJ Trading | demkova@pharmalabs.eu |
+| 5 | Covitar | info@covitar.cz |
+| 6 | Valphira | frank.elvers@valphira.com |
+| 7 | Mighty Supplements | taavi@mighti.me |
+| 8 | MedPro Nutraceuticals | medpro@medpro.lv |
+| 9 | Activ'Inside | hello@activinside.com |
+| 10 | Private Vitamin | sales@privatevitamin.com |
+| 11 | Lab Formula | alain@lombardia.be |
+| 12 | Biostile | samo.bahor@biostile.si |
+| 13 | SuppliPack | info@supplipack.com |
+| 14 | Mycogenius | info@functionalmushrooms.eu |
+| 15 | Piping Rock | nphillips@pipingrock.com |
+| 16 | Superior Supplement Manufacturing | contact@superiorsupplementmfg.com |
+| 17 | Green Star Labs | victor.rivera@greenstarlabs.net |
+| 18 | Vitalpax | zachp@vitalpax.com |
+| 19 | Divine Design Manufacturing | info@divinedesignmanufacturing.com |
+| 20 | BL Bio Lab | damelin@blbiolab.com |
+| 21 | Toro Labs | cs@torolabsltd.com |
+| 22 | Earth's Creation | ashley@ecusa.co |
+| 23 | Youngsome International | youngsomeherbs@gmail.com |
+| 24 | FormAhead | matt@formahead.com |
+| 25 | UniWell Laboratories | apascal@uniwelllabs.com |
+| 26 | Concept Matrix Solutions | info@conceptmatrixsolutions.com |
+| 27 | Peakfinity Labs | rahul@peakfinitylabs.com |
+| 28 | Finora Nutra | hello@finoranutra.com |
+| 29 | Dynamic Nutraceuticals | jdraper@dynamicnutraceuticals.com |
+| 30 | Well Aliments | info@wellaliments.com |
+| 31 | Smash Pharma | operations@smashpharma.com |
+| 32 | Product Management Group | admin@productmgmtgroup.com |
+| 33 | SST TEK | info@ssttekinc.com |
+| 34 | Aviva Naturals | sunil@avivanaturals.com |
+| 35 | Origin Nutraceutical | kennyh@originnutra.com |
+| 36 | Adept Life Sciences | support@adeptlifesciences.com |
+| 37 | Solis Labs | sarah@solislabs.com |
+| 38 | Natures Brands | sales@naturesbrands.com |
+| 39 | Alpha Creations | alphacreationsca@outlook.com |
+| 40 | Auri Nutra | auriorganic@gmail.com |
+| 41 | Kief-Pak | info@kiefpak.com |
+| 42 | Premier Formulations | info@premierformulations.com |
