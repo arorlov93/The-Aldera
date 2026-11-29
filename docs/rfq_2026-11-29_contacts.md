@@ -32,13 +32,18 @@
 | 25 | Youngsome International Inc | США, Гардина, Калифорния | youngsomeherbs@gmail.com (с сайта, страница visit_us), тел. +1 626 392 1176 | **фасовщик**: капсулы в пакеты, блистеры; FDA-registered и 21 CFR 111 (по их словам); низкий минимум; 2-4 недели. Почта на gmail, проверить юрлицо |
 | 26 | FormAhead | не указана | matt@formahead.com | в основном косметика и бытовое, БАДов в профиле нет; низкий приоритет |
 | 27 | UniWell Laboratories, LLC | США | apascal@uniwelllabs.com | капсулы, порошки |
+| 28 | Concept Matrix Solutions | США | info@conceptmatrixsolutions.com | разработка систем доставки, white label; профиль больше R&D |
+| 29 | Peakfinity Labs / VASU Healthcare | офис США (+1 610), заводы VASU, вероятно, Индия | rahul@peakfinitylabs.com | сами продают на TikTok Shop и Amazon; уточнить страну производства |
+| 30 | Finora trading llc (FINORA Nutra) | США (+1 323) | hello@finoranutra.com | заявляют магний глицинат, cGMP; ориентированы на Африку; «trading» в названии, проверить завод |
+| 31 | Dynamic Nutraceuticals, LLC | США, Стейтсвилл, Северная Каролина | jdraper@dynamicnutraceuticals.com | минимум 1 000 единиц на капсулы |
+| 32 | Piping Rock UK Ltd | Великобритания | nphillips@pipingrock.com | крупный бренд и производитель (основное производство в США) |
 
 ## Для вставки в поле «Скрытая копия»
 
 Европа и прочие:
-mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu
+mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu, nphillips@pipingrock.com
 
 США:
-contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com
+contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com, info@conceptmatrixsolutions.com, rahul@peakfinitylabs.com, hello@finoranutra.com, jdraper@dynamicnutraceuticals.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
