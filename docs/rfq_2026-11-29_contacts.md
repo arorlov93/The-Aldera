@@ -42,6 +42,11 @@
 | 35 | Product Management Group (PMG) | США, Бока-Ратон, Флорида | admin@productmgmtgroup.com | производство на партнёрских заводах, то есть посредник; сток от 1 000 единиц |
 | 36 | Sibu, LLC | США | peter@sibu.com | сырьё облепихи; не наш профиль, в рассылку не включён |
 | 37 | Blue Light Inc / Treasure of the East | США | dylan.quest@treasureoftheeast.com | травы китайской медицины; не наш профиль, в рассылку не включён |
+| 38 | SST TEK Inc. | США, Оук-Ридж, Нью-Джерси | info@ssttekinc.com (с сайта, ssttekinc.com/contact-us) | производство, упаковка, склад и фулфилмент |
+| 39 | Aviva Natural Supplements | США, Нью-Джерси | sunil@avivanaturals.com | GMP от UL и NPA, органик USDA; срок 8-12 недель |
+| 40 | Origin Nutraceutical | США, Юта | kennyh@originnutra.com | капсулы, полный цикл |
+| 41 | Adept Life Science, LLC | США | support@adeptlifesciences.com | **GMP сертифицирован NSF** (проверить в реестре); срок 8 недель |
+| 42 | SolisLabs, LLC | США | sarah@solislabs.com | «доступ к FDA-зарегистрированным площадкам», то есть, скорее всего, посредник |
 
 ## Для вставки в поле «Скрытая копия»
 
@@ -49,6 +54,6 @@
 mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu, nphillips@pipingrock.com
 
 США:
-contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com, info@conceptmatrixsolutions.com, rahul@peakfinitylabs.com, hello@finoranutra.com, jdraper@dynamicnutraceuticals.com, info@wellaliments.com, operations@smashpharma.com, admin@productmgmtgroup.com
+contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com, info@conceptmatrixsolutions.com, rahul@peakfinitylabs.com, hello@finoranutra.com, jdraper@dynamicnutraceuticals.com, info@wellaliments.com, operations@smashpharma.com, admin@productmgmtgroup.com, info@ssttekinc.com, sunil@avivanaturals.com, kennyh@originnutra.com, support@adeptlifesciences.com, sarah@solislabs.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
