@@ -27,6 +27,11 @@
 | 20 | Vitalpax Inc | США | zachp@vitalpax.com | минимум 5 000 единиц; капсулы, своя или готовая формула |
 | 21 | Divine Design Manufacturing | США | info@divinedesignmanufacturing.com | капсулы, фасовка (co-packing) |
 | 22 | BL Bio Lab | США (по профилю) | damelin@blbiolab.com | капсулы, порошки, широкий профиль |
+| 23 | Toro Labs LTD. | США, Южная Флорида | cs@torolabsltd.com | площадка 100 000 кв. футов рядом с Майами |
+| 24 | Earth's Creation USA | США | ashley@ecusa.co | капсулы, упаковка и этикетка, тесты на содержание |
+| 25 | Youngsome International Inc | США, Гардина, Калифорния | youngsomeherbs@gmail.com (с сайта, страница visit_us), тел. +1 626 392 1176 | **фасовщик**: капсулы в пакеты, блистеры; FDA-registered и 21 CFR 111 (по их словам); низкий минимум; 2-4 недели. Почта на gmail, проверить юрлицо |
+| 26 | FormAhead | не указана | matt@formahead.com | в основном косметика и бытовое, БАДов в профиле нет; низкий приоритет |
+| 27 | UniWell Laboratories, LLC | США | apascal@uniwelllabs.com | капсулы, порошки |
 
 ## Для вставки в поле «Скрытая копия»
 
@@ -34,6 +39,6 @@
 mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu
 
 США:
-contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com
+contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
