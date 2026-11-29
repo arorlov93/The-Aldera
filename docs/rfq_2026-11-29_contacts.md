@@ -47,6 +47,11 @@
 | 40 | Origin Nutraceutical | США, Юта | kennyh@originnutra.com | капсулы, полный цикл |
 | 41 | Adept Life Science, LLC | США | support@adeptlifesciences.com | **GMP сертифицирован NSF** (проверить в реестре); срок 8 недель |
 | 42 | SolisLabs, LLC | США | sarah@solislabs.com | «доступ к FDA-зарегистрированным площадкам», то есть, скорее всего, посредник |
+| 43 | Natures Brands Inc | США | sales@naturesbrands.com | органик, косметика и БАДы, 25 лет |
+| 44 | Alpha Creations Supplement Manufacturer | США (по профилю) | alphacreationsca@outlook.com | почта на outlook; профиль больше гуммис |
+| 45 | Auri Nutra Inc | США, Лонг-Айленд, Нью-Йорк | auriorganic@gmail.com | cGMP, UL и USDA Organic (по их словам); почта на gmail |
+| 46 | Kief-Pak | США | info@kiefpak.com | много категорий; срок 2 недели |
+| 47 | Premier Formulations | США | info@premierformulations.com | GMP, FDA-registered, «Eurofins certified»; срок 4-6 недель; минимум 1 000 флаконов |
 
 ## Для вставки в поле «Скрытая копия»
 
@@ -54,6 +59,6 @@
 mmocarski@equalanpharma.eu, info@nutradare.com, info@vitalforcelabs.com, demkova@pharmalabs.eu, info@covitar.cz, frank.elvers@valphira.com, taavi@mighti.me, medpro@medpro.lv, hello@activinside.com, sales@privatevitamin.com, alain@lombardia.be, samo.bahor@biostile.si, info@supplipack.com, info@functionalmushrooms.eu, nphillips@pipingrock.com
 
 США:
-contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com, info@conceptmatrixsolutions.com, rahul@peakfinitylabs.com, hello@finoranutra.com, jdraper@dynamicnutraceuticals.com, info@wellaliments.com, operations@smashpharma.com, admin@productmgmtgroup.com, info@ssttekinc.com, sunil@avivanaturals.com, kennyh@originnutra.com, support@adeptlifesciences.com, sarah@solislabs.com
+contact@superiorsupplementmfg.com, victor.rivera@greenstarlabs.net, zachp@vitalpax.com, info@divinedesignmanufacturing.com, damelin@blbiolab.com, cs@torolabsltd.com, ashley@ecusa.co, youngsomeherbs@gmail.com, matt@formahead.com, apascal@uniwelllabs.com, info@conceptmatrixsolutions.com, rahul@peakfinitylabs.com, hello@finoranutra.com, jdraper@dynamicnutraceuticals.com, info@wellaliments.com, operations@smashpharma.com, admin@productmgmtgroup.com, info@ssttekinc.com, sunil@avivanaturals.com, kennyh@originnutra.com, support@adeptlifesciences.com, sarah@solislabs.com, sales@naturesbrands.com, alphacreationsca@outlook.com, auriorganic@gmail.com, info@kiefpak.com, info@premierformulations.com
 
 Vision Meditech (jon@...), BMP и Pharma Europe ведём отдельными ответами, в общую рассылку не включаем.
