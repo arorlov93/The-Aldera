@@ -49,7 +49,7 @@ Production in the US is of interest to us. We are open to a call today or tomorr
 
 Before the call, please send the company name, address and FDA food facility registration number of your US production site, so we can prepare.
 
-We can talk today between 16:00 and 19:00 Amsterdam time, or tomorrow between 15:00 and 19:00 Amsterdam time.
+We can talk today between 17:00 and 19:00 Amsterdam time (11:00 to 13:00 Miami time), or tomorrow between 15:00 and 19:00 Amsterdam time (9:00 to 13:00 Miami time).
 
 Which time works for you?
 
