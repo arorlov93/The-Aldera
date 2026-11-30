@@ -1,0 +1,60 @@
+# Промпт для Claude в Chrome: ответы Biostile и Vitalforce 30.11.2026
+
+Скопируйте всё, что ниже линии, в Claude в Chrome.
+
+---
+
+Задача: отправить 2 ответа в существующих цепочках с почты info@thealdera.com через Gmail в браузере. Владелец утвердил тексты, отправлять можно.
+
+ПРАВИЛА
+1. Открой Gmail и убедись, что в правом верхнем углу активен ящик info@thealdera.com. Если активен другой ящик, переключись. Если такого ящика нет, остановись и сообщи.
+2. Каждый ответ отправляй В СУЩЕСТВУЮЩЕЙ цепочке: найди письмо по адресу отправителя (поиск Gmail: from:адрес), открой последнее письмо от него и нажми «Ответить» (не «Ответить всем», не «Переслать»). В поле «Кому» должен быть ровно один адрес из задания. Поля «Копия» и «Скрытая копия» не использовать.
+3. Если письмо от этого отправителя не найдено, НЕ создавай новое письмо: остановись и сообщи.
+4. Вставь текст ДОСЛОВНО, без изменений и без вложений. Тему не меняй (останется «Re: ...»).
+5. Если Gmail автоматически подставляет подпись, удали её: подпись уже есть в тексте. Процитированное старое письмо под ответом можно оставить.
+6. Между отправками пауза 30-60 секунд.
+7. Если Gmail показывает ошибку или предупреждение, остановись и сообщи.
+8. Ничего не отвечай на другие входящие и ничего не удаляй.
+9. В конце пришли отчёт: «номер / адрес / отправлено или ошибка», и проверь в папке «Отправленные», что каждое письмо ушло одному адресату в нужной цепочке.
+
+ОТВЕТ 1
+Найти: from:samo.bahor@biostile.si
+Кому: samo.bahor@biostile.si
+Текст:
+
+Dear Samo,
+
+We agree to sign the mutual NDA and complete the New Customer Registration Form before pricing. We will return both to you.
+
+We would order bulk capsules only. Sachet packing will be done separately, so the pouch is not needed.
+
+Our first order is 150,000 capsules for each of the two magnesium products, 300,000 capsules in total.
+
+Can your MOQ of 300,000 capsules apply to the total of both products?
+
+Best regards,
+Polina Orlova
+The Aldera | 518 GROUP LLC
++1 929 830 0038
+info@thealdera.com
+
+ОТВЕТ 2
+Найти: from:vitalforcelabs.com
+Кому: адрес Ivo Putman из его письма (домен vitalforcelabs.com). Если в цепочке несколько адресов, отвечай только на адрес Ivo Putman.
+Текст:
+
+Dear Ivo,
+
+Production in the US is of interest to us. We are open to a call today or tomorrow.
+
+Before the call, please send the company name, address and FDA food facility registration number of your US production site, so we can prepare.
+
+We can talk today between 16:00 and 19:00 Amsterdam time, or tomorrow between 15:00 and 19:00 Amsterdam time.
+
+Which time works for you?
+
+Best regards,
+Polina Orlova
+The Aldera | 518 GROUP LLC
++1 929 830 0038
+info@thealdera.com
