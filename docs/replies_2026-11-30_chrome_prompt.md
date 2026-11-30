@@ -1,10 +1,10 @@
-# Промпт для Claude в Chrome: ответы Biostile и Vitalforce 30.11.2026
+# Промпт для Claude в Chrome: ответы Biostile, Vitalforce, Private Vitamin 30.11.2026
 
 Скопируйте всё, что ниже линии, в Claude в Chrome.
 
 ---
 
-Задача: отправить 2 ответа в существующих цепочках с почты info@thealdera.com через Gmail в браузере. Владелец утвердил тексты, отправлять можно.
+Задача: отправить 3 ответа в существующих цепочках с почты info@thealdera.com через Gmail в браузере. Владелец утвердил тексты, отправлять можно.
 
 ПРАВИЛА
 1. Открой Gmail и убедись, что в правом верхнем углу активен ящик info@thealdera.com. Если активен другой ящик, переключись. Если такого ящика нет, остановись и сообщи.
@@ -52,6 +52,29 @@ Before the call, please send the company name, address and FDA food facility reg
 We can talk today between 17:00 and 19:00 Amsterdam time (11:00 to 13:00 Miami time), or tomorrow between 15:00 and 19:00 Amsterdam time (9:00 to 13:00 Miami time).
 
 Which time works for you?
+
+Best regards,
+Polina Orlova
+The Aldera | 518 GROUP LLC
++1 929 830 0038
+info@thealdera.com
+
+ОТВЕТ 3
+Найти: from:sales@privatevitamin.com
+Кому: sales@privatevitamin.com
+Текст:
+
+Dear Tjaša,
+
+A size 000 capsule does not work for us. Our specification is 100 mg elemental magnesium in a size 00 capsule.
+
+Your bulk price for magnesium bisglycinate is about twice the other offers we have for the same specification.
+
+A lead time of 8 to 12 weeks is also longer than the other offers.
+
+To stay in our selection, we need a revised quote for size 00, the FDA food facility registration number of the plant, and the price for sachets and boxes.
+
+Can you send this by Wednesday, December 2?
 
 Best regards,
 Polina Orlova
