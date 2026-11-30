@@ -1,10 +1,10 @@
-# Промпт для Claude в Chrome: ответы Biostile, Vitalforce, Private Vitamin 30.11.2026
+# Промпт для Claude в Chrome: ответы Biostile, Vitalforce, Private Vitamin, Aviva 30.11.2026
 
 Скопируйте всё, что ниже линии, в Claude в Chrome.
 
 ---
 
-Задача: отправить 3 ответа в существующих цепочках с почты info@thealdera.com через Gmail в браузере. Владелец утвердил тексты, отправлять можно.
+Задача: отправить 4 ответа в существующих цепочках с почты info@thealdera.com через Gmail в браузере. Владелец утвердил тексты, отправлять можно.
 
 ПРАВИЛА
 1. Открой Gmail и убедись, что в правом верхнем углу активен ящик info@thealdera.com. Если активен другой ящик, переключись. Если такого ящика нет, остановись и сообщи.
@@ -80,4 +80,25 @@ Best regards,
 Polina Orlova
 The Aldera | 518 GROUP LLC
 +1 929 830 0038
+info@thealdera.com
+
+ОТВЕТ 4
+Найти: from:sunil@avivanaturals.com
+Кому: sunil@avivanaturals.com
+Текст:
+
+Hi Sunil,
+
+We can work with your MOQ in one of two ways:
+
+1. 150,000 capsules for each of our two magnesium products, 300,000 capsules in total, if your MOQ can apply to the total.
+2. 300,000 capsules of one product, magnesium bisglycinate only. That is 150,000 foil sachets of 2 capsules and 5,000 cartons of 30 sachets. The second product would follow in a later order.
+
+For the option that works for you, please send the price per finished carton, the lead time from order confirmation and your FDA registration number.
+
+Can you send this by Wednesday, December 2?
+
+Best regards,
+Aleksandr Orlov
+The Aldera | 518 GROUP LLC
 info@thealdera.com
