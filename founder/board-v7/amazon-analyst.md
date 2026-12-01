@@ -4,10 +4,10 @@
 
 ## Вердикт
 
-1. **По дозе 160 мг на порцию конкурентно.** Ровно столько у Sports Research (2 капсулы по 80 мг). Лидеры №1 и №4 категории, Pure Encapsulations и Thorne, дают 120 мг на порцию и продают 100K+ и 70K+ в месяц. Доза на порцию не решает, кто продаётся.
-2. **По цене за миллиграмм неконкурентно, и 160 мг это ухудшает на 25%.** При $29,99 за 30 саше наш эквивалент 200 мг стоит $1,25 (при 200 мг на саше было бы $1,00). Это в 2,5-3 раза дороже Pure, Thorne, Sports Research и в 4-9 раз дороже массовых банок.
-3. **Что реально опасно:** не число 160, а расхождение чисел. Черновик названия в `strategy.md` написан под «200 mg»; при 160 мг его надо менять, иначе это и жалоба «bait and switch» (обман с подменой), и провал проверки TIC (лаборатория сверяет содержание с этикеткой).
-4. **Итог:** 160 мг на Amazon допустимы, если число одно и то же везде (название, лицо коробки, саше, картинки) и подано «на саше». Выигрываем не дозой и не ценой, а форматом и отчётом партии.
+1. **По дозе 160 мг на порцию конкурентно.** Столько же у Sports Research (2 капсулы по 80 мг). Лидеры Pure Encapsulations и Thorne дают 120 мг на порцию и продают 100K+ и 70K+ в месяц: доза на порцию не решает, кто продаётся.
+2. **По цене за миллиграмм неконкурентно, 160 мг ухудшают её на 25%.** При $29,99 за 30 саше эквивалент 200 мг стоит $1,25 (при 200 мг было бы $1,00): в 2,5-3 раза дороже Pure, Thorne, Sports Research, в 4-9 раз дороже массовых банок.
+3. **Опасно расхождение чисел, а не 160.** Черновик названия в `strategy.md` под «200 mg» надо менять: иначе жалоба «bait and switch» (обман с подменой) и провал проверки TIC (лаборатория сверяет содержание с этикеткой).
+4. **Итог:** 160 мг допустимы, если одно число стоит везде (название, коробка, саше, картинки) и подано «на саше». Выигрываем форматом и отчётом партии, не дозой и не ценой.
 
 ## Конкуренты
 
@@ -28,10 +28,10 @@
 
 ## Жалобы «на порцию» против «на капсулу»
 
-- Nature's Bounty: «You get 240 mg of magnesium Per Serving... but a serving is 2 capsules. This almost seems like a bait and switch» (Walmart, 3★). Та же тема у Nature Made, Doctor's Best, Thorne (4 из 6 разобранных продуктов).
-- Nature Made вынужден был выпустить отдельное объяснение: «Each capsule contains 100 mg of magnesium», порция 2 капсулы = 200 мг ([naturemade.com](https://www.naturemade.com/blogs/knowledge-hub/the-serving-size-for-the-magnesium-glycinate-200-mg-capsules-says-two-capsules-how-much-magnesium-is-in-each-capsule)).
-- Обратная жалоба на низкую дозу: тема «Dosage» в сводке Amazon у Double Wood 154 из 332 упоминаний отрицательные, у NatureBell 83 из 144 (файл 21.11). Честная малая цифра тоже собирает единицы, если покупателю приходится глотать 3-4 капсулы.
-- NOW публично называет обманом, когда на лице банки вес соли, а в таблице элементный магний (по выдаче поиска, [nowfoods.com](https://nowfoods.com/node/43798), страница отдала 403). FDA: в таблице состава указывается вес минерала, соль идёт в список ингредиентов ([FDA, Labeling Guide, гл. IV](https://www.fda.gov/food/dietary-supplements/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling)).
+- Nature's Bounty: «You get 240 mg of magnesium Per Serving... but a serving is 2 capsules. This almost seems like a bait and switch» (Walmart, 3★). Та же тема у Nature Made, Doctor's Best, Thorne.
+- Nature Made выпустил отдельное объяснение: «Each capsule contains 100 mg of magnesium» ([naturemade.com](https://www.naturemade.com/blogs/knowledge-hub/the-serving-size-for-the-magnesium-glycinate-200-mg-capsules-says-two-capsules-how-much-magnesium-is-in-each-capsule)).
+- Обратная жалоба, на малую дозу: тема «Dosage» в сводке Amazon отрицательная у Double Wood в 154 из 332 упоминаний, у NatureBell в 83 из 144 (файл 21.11).
+- NOW называет обманом вес соли на лице банки при элементном магнии в таблице (по выдаче поиска, [nowfoods.com](https://nowfoods.com/node/43798), страница отдала 403). FDA: в таблице состава вес минерала, соль в списке ингредиентов ([FDA, гл. IV](https://www.fda.gov/food/dietary-supplements/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling)).
 
 ## Варианты названия (слова сверить с этикеткой завода)
 
@@ -54,8 +54,8 @@
 
 ## Подача дозы на упаковке и в карточке
 
-Панель Supplement Facts (таблица состава) переносится с шаблона завода дословно, её не правим. Управляем всем вокруг неё:
-1. Лицо коробки и саше: «160 mg magnesium per packet» («160 мг магния в саше»), то же число, что в названии. Вес соли (около 1 600 мг порошка на саше) крупно нигде не пишем.
+Панель Supplement Facts (таблица состава) берём с шаблона завода дословно. Управляем тем, что вокруг:
+1. Лицо коробки и саше: «160 mg magnesium per packet» («160 мг магния в саше»), как в названии. Вес порошка (около 1 600 мг на саше) крупно не пишем.
 2. Картинка 2: «1 packet = 2 capsules = 160 mg magnesium. 80 mg in each capsule.» («1 саше = 2 капсулы = 160 мг магния. 80 мг в каждой капсуле.»)
 3. Картинка с Supplement Facts крупно, строки размера порции и магния выделены (Amazon и так требует читаемую этикетку).
 4. Пункт 1 карточки: «One packet is one serving: 2 capsules, 160 mg of magnesium in total.» («Одно саше это одна порция: 2 капсулы, всего 160 мг магния.»)
