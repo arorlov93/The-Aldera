@@ -1,46 +1,45 @@
-# Промпт для Claude в Chrome: итоговая цена $2,50 за коробку с доставкой до Майами
+# Промпт для Claude в Chrome: цена $2,50 с доставкой и закрытие сделки до 31.12
 
-Скопировать целиком в Claude in Chrome, открыв Gmail ящика info@thealdera.com.
+Версия 2 (23.12): заменяет первую версию этого промпта. Скопировать целиком в Claude in Chrome.
 
 ---
 
-Ты работаешь в Gmail ящика info@thealdera.com. Отвечай мне только по-русски. Я владелец бренда The Aldera (юрлицо 518 GROUP LLC).
+Ты работаешь в моём Gmail (ящик info@thealdera.com) и в центре сообщений Alibaba, если я в нём залогинен. Отвечай мне только по-русски. Я владелец бренда The Aldera (юрлицо 518 GROUP LLC).
 
-Задача: всем производителям готового продукта под ключ (капсулы магния в саше, 30 саше в коробке) сообщить нашу итоговую цену: $2,50 за коробку с доставкой до Майами, всё включено. Другой цены нет.
+Задача: написать производителям готового продукта под ключ (капсулы магния в саше, 30 саше в коробке), чья цена близка к $2,50, что наша итоговая цена $2,50 за коробку с доставкой до Майами и что сделку надо закрыть до конца года. Закрыть значит оплатить первую часть (депозит) до 31 декабря, со всеми согласованиями до неё.
 
 ## ГЛАВНОЕ ПРАВИЛО
-Сначала только черновики. Нажимаешь «Отправить» лишь после того, как я напишу в этом чате «отправляй». Ссылки на оплату не открывай, файлы не скачивай.
+Сначала только черновики. Отправляешь лишь после того, как я напишу в этом чате «отправляй». Ссылки на оплату не открывай, ничего не оплачивай, файлы не скачивай.
 
 ## ШАГ 1. Кому пишем
-Производители под ключ из декабрьской переписки:
-- Shandong Health Biotech, Nina, sales@sdhealthbio.com
-- Pesicon, Susie, susie@bschealthy.com
-- Health Source, Scarlett Liu, scarlett@chinahealthsource.com
-- Pharmatech Asia (PAG), Tiana, tiana@pagpharmatech.com
-- Zoomsheal, Johnson Hong, hongsen@zoomsheal.com
-- Handian, Grace Xu, sales03@hdnutra.com
-- Vitalforce / Vita-Pros, Ivo Putman, info@vitalforcelabs.com
-- Sirio Americas, Ricardo Eguez, ricardo.eguez@sirioamericas.com
+1. Health Source, Scarlett Liu, scarlett@chinahealthsource.com (почта). Их цена $1,85 FOB.
+2. Nutrifirst, Sophie Nie, nxh@nutrifirst.cn (почта). Их цена $2,16 / $2,36. 19.12 мы им отказали, это возвращение к их предложению.
+3. Zhengzhou Liferio Biotechnology, Marin shen (Alibaba). Их цена $2,25 / $2,88 EXW, ноябрь.
+4. Henan Shizhen Hanfang, Serena Liu (Alibaba). Их цена $3,30 DAP / $3,75 DDP, ноябрь.
 
-Не пиши: Honglan (выведена владельцем), всем, кому мы уже отказали (Nutrifirst, Innova Nutra, Nutricare, Activ'Inside), поставщикам только капсул, только саше или коробок и фасовщикам.
-
-Если найдёшь в почте или во вложениях другого производителя под ключ с ценой около $2,70 за коробку или ниже, добавь его в список и скажи мне, кто это.
+Если найдёшь в почте, Alibaba или чатах Wonnda другого производителя под ключ с ценой до $3,00 за коробку (в том числе того, кто называл около $2,70), добавь в список и скажи мне, кто это. Shandong, Pesicon, Honglan и ASAP не пиши.
 
 ## ШАГ 2. Проверка перед черновиком
-Для каждого открой всю цепочку и проверь, писали ли мы уже цену $2,50 (или «2.5», «USD 2.50», «target price 2.50»). Если уже писали, черновик не делай, только отметь в отчёте: когда писали и что они ответили.
+Открой всю переписку с каждым. Если мы уже называли $2,50, всё равно делай этот черновик (в нём новый срок), но отметь в отчёте, когда называли и что они ответили.
 
 ## ШАГ 3. Черновик
-Ответом в последнюю цепочку с этим поставщиком (Reply), не новым письмом. Подставь только имя. Текст не меняй.
+В почте: ответом в последнюю цепочку (Reply). В Alibaba: сообщением в существующий чат, в поле ввода, без нажатия «Отправить». Подставь только имя. Для Nutrifirst первой строкой после приветствия добавь: «We are coming back to your offer.»
 
 ```
 Hello [Name],
 
-Our final price is USD 2.50 per box, delivered to Miami, FL.
-This includes everything: capsules, printed sachets, printed box, freight to Miami, US customs clearance and duty.
-The price is the same for every SKU.
-We do not consider other prices.
+We want to close the order for our first batch before the end of this year.
 
-If you accept, please confirm in writing. We will then confirm the SKU list and quantities, and ask for a proforma invoice to 518 GROUP LLC. The bank beneficiary must be the company named on your business license.
+Our final price is USD 2.50 per box, delivered to Miami, FL. This includes everything: capsules, printed sachets, printed box, freight to Miami, US customs clearance and duty. The price is the same for every SKU. We do not consider other prices.
+
+Order: about 5,000 boxes in total, magnesium capsules, 2 capsules per sachet, 30 sachets per box. The split between SKUs will come with our specification.
+
+Timeline:
+1. December 26: your written confirmation of the price.
+2. December 29: our final specification and SKU split; your proforma invoice to 518 GROUP LLC and a copy of your business license.
+3. December 31: we pay the deposit by wire.
+
+The bank beneficiary must be the company named on your business license.
 
 Best regards,
 Polina Orlova
@@ -48,16 +47,22 @@ The Aldera (518 GROUP LLC)
 +1 929 830 0038, info@thealdera.com
 ```
 
-Дословный перевод (для меня, в письмо не вставлять):
+Дословный перевод (для меня, в сообщение не вставлять):
 ```
 Здравствуйте, [Имя],
 
-Наша итоговая цена 2,50 доллара США за коробку с доставкой до Майами, Флорида.
-Это включает всё: капсулы, печатные саше, печатную коробку, доставку до Майами, таможенное оформление в США и пошлину.
-Цена одинаковая для каждого SKU.
-Другие цены мы не рассматриваем.
+Мы хотим закрыть заказ на нашу первую партию до конца этого года.
 
-Если вы согласны, пожалуйста, подтвердите письменно. Затем мы подтвердим список SKU и количества и запросим проформу-инвойс на 518 GROUP LLC. Получателем платежа в банке должна быть компания, указанная в вашей бизнес-лицензии.
+Наша итоговая цена 2,50 доллара США за коробку с доставкой до Майами, Флорида. Это включает всё: капсулы, печатные саше, печатную коробку, доставку до Майами, таможенное оформление в США и пошлину. Цена одинаковая для каждого SKU. Другие цены мы не рассматриваем.
+
+Заказ: около 5 000 коробок всего, капсулы магния, 2 капсулы в саше, 30 саше в коробке. Разбивка по SKU придёт вместе с нашей спецификацией.
+
+Сроки:
+1. 26 декабря: ваше письменное подтверждение цены.
+2. 29 декабря: наша финальная спецификация и разбивка по SKU; ваша проформа-инвойс на 518 GROUP LLC и копия вашей бизнес-лицензии.
+3. 31 декабря: мы оплачиваем депозит банковским переводом.
+
+Получателем платежа в банке должна быть компания, указанная в вашей бизнес-лицензии.
 
 С уважением,
 Polina Orlova
@@ -65,6 +70,8 @@ The Aldera (518 GROUP LLC)
 +1 929 830 0038, info@thealdera.com
 ```
 
+Для Nutrifirst перевод добавленной строки: «Мы возвращаемся к вашему предложению.»
+
 ## ШАГ 4. Отчёт мне
-Таблица: поставщик | писали ли уже $2,50 (дата) | черновик создан (да/нет) | их последняя цена.
-Потом жди «отправляй». После отправки дай список: кому ушло, время.
+Таблица: поставщик | канал (почта или Alibaba) | называли ли уже $2,50 (дата) | черновик готов (да/нет).
+Потом жди «отправляй». После отправки: кому ушло и когда. Дальше каждый день до 31.12 проверяй ответы и сообщай мне, кто подтвердил цену.
