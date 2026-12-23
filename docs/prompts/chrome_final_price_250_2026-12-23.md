@@ -36,10 +36,12 @@ Order: about 5,000 boxes in total, magnesium capsules, 2 capsules per sachet, 30
 
 Timeline:
 1. December 26: your written confirmation of the price.
-2. December 29: our final specification and SKU split; your proforma invoice to 518 GROUP LLC and a copy of your business license.
+2. December 29: our final specification and SKU split; your proforma invoice to 518 GROUP LLC, a copy of your business license, and the address of the factory that will produce the order.
 3. December 31: we pay the deposit by wire.
 
 The bank beneficiary must be the company named on your business license.
+
+We will review the samples at your factory in China.
 
 Best regards,
 Polina Orlova
@@ -59,10 +61,12 @@ The Aldera (518 GROUP LLC)
 
 Сроки:
 1. 26 декабря: ваше письменное подтверждение цены.
-2. 29 декабря: наша финальная спецификация и разбивка по SKU; ваша проформа-инвойс на 518 GROUP LLC и копия вашей бизнес-лицензии.
+2. 29 декабря: наша финальная спецификация и разбивка по SKU; ваша проформа-инвойс на 518 GROUP LLC, копия вашей бизнес-лицензии и адрес фабрики, которая будет производить заказ.
 3. 31 декабря: мы оплачиваем депозит банковским переводом.
 
 Получателем платежа в банке должна быть компания, указанная в вашей бизнес-лицензии.
+
+Образцы мы посмотрим на вашей фабрике в Китае.
 
 С уважением,
 Polina Orlova
