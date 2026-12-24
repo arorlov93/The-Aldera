@@ -1270,3 +1270,6 @@ Magnesium Bisglycinate на Chelamax, **100 мг элементного магн
 - **23.12 — указание владельца (отменяет отправку черновика Shandong):** итоговая цена $2,50 за коробку с доставкой до Майами, всё включено, одинаковая для всех SKU, другой нет. Сообщить всем производителям под ключ, кому ещё не писали. Список SKU ещё определяется. Промпт для Chrome: docs/prompts/chrome_final_price_250_2026-12-23.md.
 - **23.12 — решение владельца:** с ASAP Nutrition не работаем.
 - **23.12 — указание владельца:** писать тем, кто близок к $2,50 (Health Source, Nutrifirst, Liferio, Henan Shizhen Hanfang); закрыть до 31.12, то есть оплатить депозит со всеми согласованиями. Промпт v2.
+
+## 24.12.2026 — ответ на письмо с ценой $2,50 (вставил владелец, отправитель в тексте не указан; по признакам Nutrifirst: «getting back to us», CIF)
+Дословно (суть): «After carefully reviewing your target price of USD 2.50 per box, this price is far away from our cost. It is not commercially feasible for us to accept the order at this level, even before considering the additional international freight, customs clearance and import duties.» DDP не делают; предлагают котировку CIF до согласованного порта США, растаможка, пошлины и расходы в порту назначения на нас. Интерес к работе с 518 GROUP LLC сохраняют, просят цену, «commercially viable for both parties». Новой цены не назвали.
