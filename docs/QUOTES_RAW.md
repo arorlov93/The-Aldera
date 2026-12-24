@@ -1281,3 +1281,6 @@ Magnesium Bisglycinate на Chelamax, **100 мг элементного магн
 ## 24.12.2026 — Health Source (Scarlett), ответ на письмо с ценой $2,50 (вставил владелец)
 Дословно: «for the sachet size of 45*45mm, it is not fit with our current machine. We cannot make usd2.50 for your tarket price. Would you like to consider other package ? For example, blister package with cardboard box or bottle package with cardboard box ? Please check our business license in the attachment.»
 Итог: саше 45×45 мм на их машине не делают, $2,50 не принимают, предлагают блистер или банку в картонной коробке. Бизнес-лицензия во вложении (владелец не переслал).
+
+## 24.12.2026 — исправленная котировка после звонка (вставил владелец, отправитель не указан, картинка с ценой не дошла)
+Дословно: «After our call, I checked the quotation again and found that the system-generated price was incorrect. This is our correct quotation. Please confirm it and let me know whether we should continue with the sampling plan for this project.» Цены в картинке 0d7c2fb5ba39fc978d646a96fdb75e75.png, ждём от владельца.
