@@ -1273,3 +1273,7 @@ Magnesium Bisglycinate на Chelamax, **100 мг элементного магн
 
 ## 24.12.2026 — ответ на письмо с ценой $2,50 (вставил владелец, отправитель в тексте не указан; по признакам Nutrifirst: «getting back to us», CIF)
 Дословно (суть): «After carefully reviewing your target price of USD 2.50 per box, this price is far away from our cost. It is not commercially feasible for us to accept the order at this level, even before considering the additional international freight, customs clearance and import duties.» DDP не делают; предлагают котировку CIF до согласованного порта США, растаможка, пошлины и расходы в порту назначения на нас. Интерес к работе с 518 GROUP LLC сохраняют, просят цену, «commercially viable for both parties». Новой цены не назвали.
+
+## 24.12.2026 — котировка SKU 1, SKU 2, SKU 3 (вставил владелец, отправитель не указан; по признакам Pesicon: ждали от них цену морем)
+Цены во вложении, владелец его не прислал. Коробка: книжка (book-style) с УФ-печатью, размеры пока наши. Делают пробную фасовку мелких саше на машине, после 30 саше пробная укладка, затем финальный размер коробки. DDP морем: вес груза около 1 140 кг, около USD 4 600, транзит 26 дней; финальная сумма по месяцу отгрузки и итоговому весу. Готовят дизайн-файлы на подтверждение.
+Расчёт: $4 600 / 5 000 коробок = $0,92 за коробку; / 7 500 коробок = $0,61.
